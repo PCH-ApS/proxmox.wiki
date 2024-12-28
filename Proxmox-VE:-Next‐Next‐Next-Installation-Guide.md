@@ -86,13 +86,18 @@
    * Add:
 
      `iface vmbr0 inet dhcp`
+
      `bridge-vlan-aware yes`
+
      `bridge-vids 2-4094`
+
 
    * Comment out or remove:
 
      `#iface vmbr0 inet static`
+
         `#       address x.x.x.x/29`
+
         `#       gateway y.y.y.y`
 
 3. Save the changes and reboot the system.
