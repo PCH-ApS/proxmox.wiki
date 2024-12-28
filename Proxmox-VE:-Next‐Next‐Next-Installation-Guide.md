@@ -44,26 +44,26 @@
      * Click the Install button in the lower-right corner.
 
 ## Post-Installation Steps
-If Running Proxmox on a Laptop:
+### If Running Proxmox on a Laptop:
 
-    Access the shell via the Proxmox web GUI.
-    Modify logind.conf to prevent sleep when the lid is closed:
+1. Access the shell via the Proxmox web GUI.
+2. Modify logind.conf to prevent sleep when the lid is closed:
+   `nano /etc/systemd/logind.conf`
 
-nano /etc/systemd/logind.conf
+   * Uncomment and change the following lines:
 
-    Uncomment and change the following lines:
+     `HandleLidSwitch=ignore`
 
-HandleLidSwitch=ignore
-HandleLidSwitchExternalPower=ignore
-HandleLidSwitchDocked=ignore
+     `HandleLidSwitchExternalPower=ignore`
 
-Save changes and restart the service:
+     `HandleLidSwitchDocked=ignore`
 
-        systemctl restart systemd-logind
+   * Save changes and restart the service:
 
-    Reboot the system.
+     `systemctl restart systemd-logind`
+3. Reboot the system.
 
-Validate SSH Access
+## Validate SSH Access
 
     Log in via SSH:
 
