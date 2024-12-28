@@ -28,20 +28,20 @@
      * Click Next.
 
    * Administrative Settings
+     * Enter an administrative password (this will be changed later).
+     * Provide an admin email address.
+     * Click Next.
 
-            ```Enter an administrative password (this will be changed later).```
-            ```Provide an admin email address.```
-            ```Click Next.```
-        ```Network Configuration```
-            ```Enter:```
-                ```FQDN: Any value (this will be updated by the script).```
-                ```IP Address: x.x.x.x/29```
-                ```(I have small network segments, and defaults to VLANs with /29-size)```
-                ```Gateway: y.y.y.y```
-                ```DNS Server: y.y.y.y```
-            ```Click Next.```
-        ```Start Installation```
-            ```Click the Install button in t```he lower-right corner.
+   * Network Configuration
+     * Enter:
+       * FQDN: Any value (this will be updated by the script).
+       * IP Address: x.x.x.x/29
+         I have small network segments, and defaults to VLANs with /29-size.
+       * Gateway: y.y.y.y
+       * DNS Server: y.y.y.y
+     * Click Next.
+   * Start Installation
+     * Click the Install button in the lower-right corner.
 
 ## Post-Installation Steps
 If Running Proxmox on a Laptop:
