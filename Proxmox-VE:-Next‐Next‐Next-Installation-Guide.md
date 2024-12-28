@@ -77,26 +77,25 @@
 
 ## Configure DHCP for the Host
 
-    Edit the network interfaces configuration file:
+1. Edit the network interfaces configuration file:
 
-nano /etc/network/interfaces
+   `nano /etc/network/interfaces`
 
-Update the following:
+2. Update the following:
 
-    Add:
+   * Add:
 
-iface vmbr0 inet dhcp
-bridge-vlan-aware yes
-bridge-vids 2-4094
+     `iface vmbr0 inet dhcp`
+     `bridge-vlan-aware yes`
+     `bridge-vids 2-4094`
 
-Comment out or remove:
+   * Comment out or remove:
 
-        #iface vmbr0 inet static
-        #       address x.x.x.x/29
-        #       gateway y.y.y.y
+     `#iface vmbr0 inet static`
+        `#       address x.x.x.x/29`
+        `#       gateway y.y.y.y`
 
-    Save the changes and reboot the system.
-
+3. Save the changes and reboot the system.
 
 ***
 
