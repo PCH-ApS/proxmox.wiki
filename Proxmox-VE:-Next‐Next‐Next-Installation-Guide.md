@@ -65,15 +65,17 @@
 
 ## Validate SSH Access
 
-    Log in via SSH:
+1. Log in via SSH:
 
-ssh -o IdentitiesOnly=yes root@192.168.x.x
+   `ssh -o IdentitiesOnly=yes root@x.x.x.x`
 
-Copy your SSH key to the Proxmox root account:
 
-    ssh-copy-id -o IdentitiesOnly=yes -i ~/.ssh/AutomationKey-Proxmox.pub root@x.x.x.x
+2. Copy your SSH key to the Proxmox root account:
+   I assume that an SSH key has been created for use when logging into Proxmox as root. Replace `~/.ssh/Key-for-Proxmox.pub` with the path for the key you want to use.  
 
-Configure DHCP for the Host
+    `ssh-copy-id -o IdentitiesOnly=yes -i ~/.ssh/Key-for-Proxmox.pub root@x.x.x.x`
+
+## Configure DHCP for the Host
 
     Edit the network interfaces configuration file:
 
@@ -95,3 +97,7 @@ Comment out or remove:
 
     Save the changes and reboot the system.
 
+
+***
+
+This guide ensures that Proxmox is installed and configured with a basic network setup. For further customizations and automation, check out the scripts and configuration files in this repository.
