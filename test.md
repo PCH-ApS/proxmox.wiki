@@ -82,4 +82,17 @@ OPTIONAL_KEYS = {
     }
 ```
 
+## How to Use the Script
+### Prepare Your Environment
+  * Clone this repo to your local machine.
+  * Install the required Python libraries.
+
+### Set Up Your Configuration
+  * Create a JSON file with all the settings for your VM.
+  * Double-check that all mandatory keys are included. That any optional keys you want to use are included.
+
+### Run the Script
+```bash
+  ./create_vm_linux.py /path/to/the/configuration.json
+```
 
