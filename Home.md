@@ -9,5 +9,6 @@ But then reality set in. After weighing the effort vs. the benefit (at least for
 With Proxmox up and running, the next step was creating VM templates (for Linux). The goal? To spin up VMs from these templates that are prepped with all the basics (like SSH keys) and ready for further configuration using Ansible playbooks. Again, I kept it simple and repeatable by relying on scripts and config files.
 
 The idea is to make it easy to rebuild everything from scratch—up to this point—as long as I have the configs handy. I sometimes lose track of where I am during a project and decide to start over. This approach makes that process much less of a pain.
+
 This repo is my way of sharing that approach with anyone who might find it useful. I hope it helps you simplify your infrastructure setup as much as I hope it will for me!
 
