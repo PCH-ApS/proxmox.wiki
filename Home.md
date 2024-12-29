@@ -2,7 +2,7 @@
 
 I’ve always wanted to automate as much of my infrastructure as possible with code. The thing is, I don’t make changes to my infrastructure very often, and when I do, I tend to forget to update my documentation. Sound familiar? That’s where this idea started.
 
-Initially, I planned to focus on bootstrapping my Proxmox servers. My thought was, “What if I need to start from scratch and rebuild everything?” So, the plan was to begin with the hypervisor and build everything up from there.
+Initially, I planned to automate everything starting with bootstrapping my Proxmox servers. My thought was, “What if I need to start from scratch and rebuild everything?” So, the plan was to begin with the hypervisor and build everything up from there.
 
 But then reality set in. After weighing the effort vs. the benefit (at least for my needs), I decided to simplify. Instead of over-engineering the setup, I opted for a quick, straightforward, “next-next-next” Proxmox installation. From there, I could tweak it to fit my needs using a script and a config file.
 
